@@ -10,6 +10,8 @@ Ask any question and receive a random response from the bot.
 Make your text looks like this `T E X T`.
 - `/cowsay <text>`
 Make a cow say your text.
+- `/disclaimer en/vi`
+Return a disclaimer text in the selected language, just for fun
 - `/hit @username`
 Hit up to 10 tagged users and they will receive a random damage.
 - `/insult @username`
@@ -20,6 +22,10 @@ Mock a previous chat message in `SpOngEBob sTyLE`.
 Create a poll with up to 9 options.
 - `/qotd`
 Get a random inspiring quote of the day.
+- `/referral new <service> <link or code> <expiry date>`
+Add a new referral code for the selected service
+- `/referral random <service>`
+Get a random referral code of the selected service
 - `/rep check`
 Check your current reputation scores.
 - `/rep give @username`
