@@ -34,12 +34,14 @@ Get a random inspiring quote of the day.
 Add a new referral code for the selected service
 - `/referral random <service>`
 Get a random referral code of the selected service
-- `/reminder on`
+- `/reminder on <date-time> <message>`
 Save a reminder on a certain date & time.
-- `/reminder in`
+- `/reminder in <duration> <message>`
 Save a reminder on ... minutes/days/months from the current time.
 - `/reminder list`
 List the current user's reminder on the current server.
+- `/reminder update <id> <date-time> <message>`
+Update a reminder's message or date-time by its ID. This can only be done by the user that owns the reminder.
 - `/reminder delete <id>`
 Delete a reminder by ID. This can only be done by the user that owns the reminder.
 - `/rep check`
