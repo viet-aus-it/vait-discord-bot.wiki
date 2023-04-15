@@ -1,8 +1,14 @@
 # Welcome to the vait-discord-bot wiki!
 
-## Slash Commands
+## Context Menu Commands
 
-This page contains the full list of slash commands. Omit `<>` when entering params.
+This section contains the list of functions that the user can run via Discord's Message Context Menu.
+
+- Pin: Allow a member to pin a message.
+
+## Member Commands
+
+This section contains the full list of slash commands. Omit `<>` when entering params.
 
 - `/8ball <question>`
 Ask any question and receive a random response from the bot.
@@ -18,6 +24,8 @@ Hit up to 10 tagged users and they will receive a random damage.
 Generate a random insult, if a user is tagged, it will insult that person directly.
 - `/mock`
 Mock a previous chat message in `SpOngEBob sTyLE`.
+- `/pin <messageId>`
+Allow a member to pin a message by its ID.
 - `/poll <question> <option1> <option2>`
 Create a poll with up to 9 options.
 - `/qotd`
@@ -26,13 +34,30 @@ Get a random inspiring quote of the day.
 Add a new referral code for the selected service
 - `/referral random <service>`
 Get a random referral code of the selected service
+- `/reminder on`
+Save a reminder on a certain date & time.
+- `/reminder in`
+Save a reminder on ... minutes/days/months from the current time.
+- `/reminder list`
+List the current user's reminder on the current server.
+- `/reminder delete <id>`
+Delete a reminder by ID. This can only be done by the user that owns the reminder.
 - `/rep check`
 Check your current reputation scores.
 - `/rep give @username`
 Give a rep to the tagged user.
+- `/rep leaderboard`
+Prints out the top 10 of the current rep leaderboard of the server.
+- `/weather <location>`
+Check the current weather of a specific location.
+
+## Mod & Admin ONLY commands
+
+This section contains Mod & Admin level commands.
+
 - `/rep take @username`
 **Admin command.** Take a rep from the tagged user.
 - `/rep set @username <number>`
-_Admin command._ Set the reputation number for the tagged user. <number> must be a whole number.
-- `/weather <location>`
-Check the current weather of a specific location.
+**Admin command.** Set the reputation number for the tagged user. <number> must be a whole number.
+- `/server-settings reminder-channel`
+**Admin command.** Set the channel to broadcast reminders to.
