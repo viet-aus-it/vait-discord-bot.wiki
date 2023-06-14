@@ -63,3 +63,11 @@ This section contains Mod & Admin level commands.
 **Admin command.** Set the reputation number for the tagged user. <number> must be a whole number.
 - `/server-settings reminder-channel`
 **Admin command.** Set the channel to broadcast reminders to.
+- `/autobump-threads list`
+**Admin command.** List all autobump threads in the server.
+- `/autobump-threads add`
+**Admin command.** Add a thread to be autobumped.
+- `/autobump-threads remove`
+**Admin command.** Remove a thread from being autobumped.
+- `/removeuserbyrole`
+**Admin command.** Remove all user with a matching role from inside a thread.
