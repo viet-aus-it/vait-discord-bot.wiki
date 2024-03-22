@@ -26,8 +26,6 @@ Generate a random insult, if a user is tagged, it will insult that person direct
 Mock a previous chat message in `SpOngEBob sTyLE`.
 - `/pin <messageId>`
 Allow a member to pin a message by its ID.
-- `/poll <question> <option1> <option2>`
-Create a poll with up to 9 options.
 - `/qotd`
 Get a random inspiring quote of the day.
 - `/referral new <service> <link or code> <expiry date>`
