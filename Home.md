@@ -50,6 +50,8 @@ Give a rep to the tagged user.
 Prints out the top 10 of the current rep leaderboard of the server.
 - `/weather <location>`
 Check the current weather of a specific location.
+- `/aoc-leaderboard`
+Get the current Advent of Code leaderboard of the server. The configuration needs to be provided by an admin. See the admin command `aoc-settings` below.
 
 ## Mod & Admin ONLY commands
 
@@ -69,3 +71,5 @@ This section contains Mod & Admin level commands.
 **Admin command.** Remove a thread from being autobumped.
 - `/removeuserbyrole`
 **Admin command.** Remove all user with a matching role from inside a thread.
+- `/server-settings set-advent-of-code-key`
+**Admin command.** Set the advent of code session key and leaderboard ID for the server.
