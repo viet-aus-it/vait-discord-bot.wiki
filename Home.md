@@ -4,7 +4,7 @@
 
 This section contains the list of functions that the user can run via Discord's Message Context Menu.
 
-- Pin: Allow a member to pin a message.
+- TBA
 
 ## Member Commands
 
